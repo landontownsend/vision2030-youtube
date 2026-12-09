@@ -1,0 +1,16 @@
+# API keys
+.env
+.Renviron
+
+# Quarto and R by-products
+*_files/
+*_cache/
+*.tex
+*.log
+.Rhistory
+.RData
+.Rproj.user/
+.quarto/
+
+# Per-video comment files written during collection (combined in data/comments.csv)
+data/comments/
